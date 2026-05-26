@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "financial-datasets": {
+      "url": "https://mcp.financialdatasets.ai/api",
+      "headers": {
+        "X-API-KEY": "67053370-8001-4ca9-9f71-3fe189f6a50a"
+      }
+    }
+  }
+}

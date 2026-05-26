@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:stockanalysis.com)",
+      "WebFetch(domain:www.financecharts.com)",
+      "Bash(claude agents *)",
+      "Skill(claude-api)",
+      "Bash(claude agent *)",
+      "Bash(claude *)",
+      "Bash(Get-Content *)",
+      "WebFetch(domain:www.tipranks.com)"
+    ]
+  },
+  "mcpServers": {
+    "financial-datasets": {
+      "type": "http",
+      "url": "https://mcp.financialdatasets.ai/",
+      "headers": {
+        "X-API-KEY": "67053370-8001-4ca9-9f71-3fe189f6a50a"
+      }
+    }
+  }
+}

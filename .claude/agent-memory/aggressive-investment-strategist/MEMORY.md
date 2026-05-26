@@ -1,0 +1,2 @@
+- [Framework: IPO 공모 청약 가중치](framework_ipo_retail_allocation.md) — 개인투자자 공모 배정 비율이 30% 이상일 경우 수급 폭발 트리거로 가중치 상향
+- [Framework: 비상장사 정량 지표 부재 처리](framework_private_no_metrics.md) — 정량 지표 미확인은 자동 감점이 아닌, 모멘텀·점유율로 보완 평가
